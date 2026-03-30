@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <style>
+        body { font-family: Arial; margin: 0; background: #f4f4f4; }
+        header { background: #333; color: white; padding: 15px; text-align: center; }
+        nav a { color: white; margin: 10px; text-decoration: none; }
+        .dashboard {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 0 10px gray;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dashboard</h1>
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="index.html">Logout</a>
+    </nav>
+</header>
+
+<div class="dashboard">
+    <div class="card">
+        <h3>Total Products</h3>
+        <p>120</p>
+    </div>
+
+    <div class="card">
+        <h3>Low Stock</h3>
+        <p>8</p>
+    </div>
+
+    <div class="card">
+        <h3>Out of Stock</h3>
+        <p>3</p>
+    </div>
+</div>
+
+</body>
+</html>
